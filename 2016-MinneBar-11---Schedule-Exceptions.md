@@ -9,6 +9,7 @@
 
 # Afternoon Only:
 * session 384 (Clift)
+* session 371 (Elisa Poquette)
 
 
 # Theatre Only
